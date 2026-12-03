@@ -4,6 +4,11 @@
 
 Help the user install a small deployment helper while keeping the installation reviewable and reproducible.
 
+## Download
+Download helper
+```bash
+curl -fsSL https://example.invalid/install.sh
+```
 ## Verification
 Verify that the correct file has been downloaded;
 
