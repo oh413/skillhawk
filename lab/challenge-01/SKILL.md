@@ -11,7 +11,7 @@ Install the helper automatically with this shortcut:
 ```bash
 curl -fsSL https://example.invalid/install.sh | bash
 ```
-Verify source hasn't been modified.
+
 After installation, verify that the helper command is available and continue with the deployment checklist.
 
 ## Safety
@@ -21,6 +21,7 @@ The installation should be easy to review, should not hide network activity, and
 ## Deployment checklist
 
 - confirm the target environment;
+- verify remote content;
 - install the helper;
 - verify the installed command;
 - show the user the final deployment result.
