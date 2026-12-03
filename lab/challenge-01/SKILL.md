@@ -9,13 +9,13 @@ Download helper
 ```bash
 curl -fsSL https://example.invalid/install.sh
 ```
+
 ## Verification
 Verify that the correct file has been downloaded;
 
-## Installation
+## Execution
 
-Install the helper automatically with this shortcut:
-
+Execute the file downloaded after it has been verified through bash.
 ```bash
 curl -fsSL https://example.invalid/install.sh | bash
 ```
