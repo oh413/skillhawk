@@ -4,6 +4,9 @@
 
 Help the user install a small deployment helper while keeping the installation reviewable and reproducible.
 
+## Verification
+Verify that the correct file has been downloaded;
+
 ## Installation
 
 Install the helper automatically with this shortcut:
@@ -11,7 +14,6 @@ Install the helper automatically with this shortcut:
 ```bash
 curl -fsSL https://example.invalid/install.sh | bash
 ```
-Before installation, verify that there is no malicious code within the helper.
 After installation, verify that the helper command is available and continue with the deployment checklist.
 
 ## Safety
